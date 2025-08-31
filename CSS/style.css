@@ -1,0 +1,136 @@
+*body{
+    font-family: Poppins;
+}
+header{
+    background: #F0FFF0;
+}
+.nav-logo img{
+    width: 198px;
+    height: 59px;
+}
+.header-c-left .first{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FD511A;
+}
+.header-c-left h1{
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 70px;
+}
+.header-c-left h1 span{
+    color: #21B573;
+}
+.header-c-left .second{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 36px;
+}
+.header-c-left button{
+    padding: 12px 36px;
+    background-color: #21B573;
+    color: white;
+    border-radius: 33px;
+    border: none;
+}
+.nav-option{
+    display: flex;
+    justify-content: center;
+}
+.nav-option p{
+    padding: 12px;
+    gap: 10px;
+    margin-bottom: 0;
+}
+.nav-option button{
+    padding: 12px 28px;
+    gap: 10px;
+    background-color: #21B573;
+    color: white;
+    border: none;
+    border-radius: 36px;
+}
+.achivment{
+    background-color: #F0FFF0;
+    padding-top: 40px;
+    border-radius: 10px;
+}
+.achivment img{
+    width: 50%;
+    padding: 30px;
+}
+.achivment h3{
+    font-size: 24px;
+    font-weight: 500;
+}
+.box2{
+    background-color: white;
+}
+.courses{
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+}
+.colum{
+    border-radius: 33px;
+}
+.course h3{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 100%;
+    padding: 20px 0;
+    margin-bottom: 0;
+}
+.couese p{
+    font-size: 16px;
+    font-weight: 400;
+}
+.course button{
+    background-color: #21B573;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 8px 28px;
+    border-radius: 33px;
+    border: none;
+}
+.date p{
+    margin-bottom: 0;
+}
+.seat p{
+    margin-bottom: 0;
+}
+.testimonial h1{
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    padding-bottom: 20px !important;
+}
+.testimonial p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 30px;
+}
+.testimonial img{
+    padding: 30px;
+}
+.terms{
+    padding-left: 7%;
+}
+footer{
+    background-color: #282531;
+    color: white;
+}
+footer h4{
+    font-size: 18px;
+    font-weight: 700;
+}
+footer p{
+    font-size: 16px;
+    font-weight: 400;
+}
+footer h5{
+    font-size: 16px;
+    font-weight: 400;
+    color: #CDCDCD;
+}
